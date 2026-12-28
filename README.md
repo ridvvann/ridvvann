@@ -27,10 +27,10 @@ I build modern, responsive web applications from front end to back end, with a f
 
 ## Featured projects
 
+- **[GeessiTools](https://geessitools.netlify.app)** — A mega free multi-service platform with 12 tools: AI image generation, background remover, color palettes, image compression, QR codes, and more. ([Code](https://github.com/ridvvann/geessitools))
+- **[GeessiAI](https://geessiai.netlify.app)** — A free AI chat platform with conversation history, specialized modes, markdown/code rendering, and image generation. ([Code](https://github.com/ridvvann/geessiai))
+- **[DesignForge](https://designforge-ridvvann.netlify.app)** — A free browser-based design editor with templates, layers, shapes, image uploads, and full-size PNG export. ([Code](https://github.com/ridvvann/designforge))
 - **[Tempo](https://github.com/ridvvann/taskmanager)** — A task manager with live Supabase sync across devices, built with Vite and deployed with Netlify.
-- **[Portfolio website](https://github.com/ridvvann/myport)** — A portfolio web app built with React, Vite, React Router, and Supabase.
-- **[NUEL](https://github.com/ridvvann/NUEL)** — A non-profit university e-library website built with HTML, CSS, and JavaScript.
-- **[Novadigital](https://github.com/ridvvann/Novadigital)** — A multi-page business website with portfolio, pricing, and contact pages.
 
 ## What I focus on
 
